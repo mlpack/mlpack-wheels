@@ -5,7 +5,7 @@ pipeline
 
   environment
   {
-    MLPACK_VERSION = '4.8.0'
+    MLPACK_VERSION = '4.9.0'
     TWINE_PYPI_TOKEN = credentials('twine-pypi-token')
   }
 
@@ -26,9 +26,6 @@ pipeline
           git clone https://github.com/mlpack/mlpack
           cd mlpack/
           git checkout $MLPACK_VERSION
-          patch -p1 < ../py_ccache_fix.patch
-          patch -p1 < ../py_setup_requirements.patch
-          patch -p1 < ../pyproject_toml.patch
 
           mkdir build/
           cd build/
