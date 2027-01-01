@@ -11,7 +11,7 @@ steps:
       curl -O -L https://github.com/xianyi/OpenBLAS/releases/download/v0.3.21/OpenBLAS-0.3.21-$OPENBLAS_ARCH.zip
       mkdir OpenBLAS-0.3.21/
       cd OpenBLAS-0.3.21/
-      unzip ../OpenBLAS-0.3.21-$OPENBLAS_ARCH.zip
+      7z x ../OpenBLAS-0.3.21-$OPENBLAS_ARCH.zip -y
     displayName: 'Download OpenBLAS'
 
   # Configure armadillo
