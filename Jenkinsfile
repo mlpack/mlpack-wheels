@@ -48,13 +48,13 @@ pipeline
           {
             name 'PYTHON_VERSION'
             values 'cp39', 'cp310', 'cp311', 'cp312', 'cp313', 'cp314',
-                   'pp37', 'pp38', 'pp39'
+                   'cp315', 'pp39', 'pp310', 'pp311'
           }
 
           axis
           {
             name 'ARCH'
-            values 'x86_64', 'i686'
+            values 'x86_64', 'i686', 'aarch64'
           }
 
           axis
